@@ -14,9 +14,9 @@ ENV PYTHONDONTWRITEBYTECODE=1 \
     FRONTEND_DIST_DIR=/app/frontend
 
 WORKDIR /app/backend
-COPY backend/requirements.txt ./
+COPY backend/requirements.txt backend/requirements-postgres.txt ./
 RUN python -m pip install --no-cache-dir --upgrade pip && \
-    python -m pip install --no-cache-dir -r requirements.txt
+    python -m pip install --no-cache-dir -r requirements-postgres.txt
 
 COPY backend/ ./
 COPY --from=frontend-build /build/frontend/dist /app/frontend

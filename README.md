@@ -71,6 +71,12 @@ GitHub Actions verifies the application, smoke-tests the container, generates SB
 
 For any non-development deployment, configure PostgreSQL, token or OIDC authentication, unique signing and encryption keys, explicit CORS origins, and DEMO_MODE=false. The public portfolio demo may contain synthetic data only.
 
+### Render with PostgreSQL
+
+Create a Render PostgreSQL database and a Docker web service from this repository in the same region. Set DATABASE_URL to the database's Internal Database URL. The container includes the psycopg driver and GitHub Actions applies every migration against PostgreSQL before delivery.
+
+For a synthetic portfolio preview, use ENVIRONMENT=development, DEMO_MODE=true, and AUTH_MODE=development. Never enter real clinical data in this mode. A production deployment must use ENVIRONMENT=production, DEMO_MODE=false, and token or OIDC authentication.
+
 ## Authentication modes
 
 `AUTH_MODE=development` accepts `X-Actor-Id`, `X-Actor-Role`, and `X-Tenant-Id` headers. For a trusted gateway deployment, set `AUTH_MODE=token` and configure a unique `ACCESS_TOKEN_SECRET` of at least 32 characters, plus `TOKEN_ISSUER` and `TOKEN_AUDIENCE`.
