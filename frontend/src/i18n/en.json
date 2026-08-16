@@ -1,0 +1,93 @@
+{
+  "app": {
+    "name": "CareFlow AI",
+    "tagline": "AI for Nursing Care"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "modules": "Modules",
+    "voiceDoc": "Voice Documentation",
+    "sisPlanner": "SIS Assistant",
+    "shiftScheduler": "Shift Planning",
+    "qualityCenter": "Quality Center",
+    "clinicalLab": "Clinical AI Lab",
+    "safetyMonitor": "Safety Monitor",
+    "integrationHub": "Integration Hub",
+    "reviewInbox": "Review Inbox",
+    "settings": "Settings",
+    "language": "Language"
+  },
+  "dashboard": {
+    "welcome": "Welcome to CareFlow AI",
+    "subtitle": "Your AI-powered platform for efficient nursing care — from voice documentation to intelligent shift planning.",
+    "modulesTitle": "Modules",
+    "modulesSubtitle": "Choose a module to get started",
+    "voiceDoc": {
+      "title": "Voice Documentation",
+      "description": "Speak your documentation naturally. Our AI structures your voice into professional nursing reports.",
+      "cta": "Start Documentation",
+      "badge": "Voice"
+    },
+    "sisPlanner": {
+      "title": "SIS Assistant",
+      "description": "Record resident conversations and convert them into structured care plans following the 6 SIS theme fields using AI.",
+      "cta": "Create Care Plan",
+      "badge": "Planning"
+    },
+    "shiftScheduler": {
+      "title": "Shift Planning",
+      "description": "AI-optimized shift scheduling considering availability, qualifications, and resident care needs.",
+      "cta": "Create Schedule",
+      "badge": "New"
+    },
+    "qualityCenter": {
+      "title": "Quality Center",
+      "description": "Audit documentation before approval and create a risk-prioritized shift handover.",
+      "cta": "Check Quality",
+      "badge": "Safety"
+    },
+    "clinicalLab": {
+      "title": "Clinical AI Lab",
+      "description": "Measure source grounding, run synthetic benchmarks, and validate draft FHIR documents.",
+      "cta": "Open Evaluation Lab",
+      "badge": "Evaluation"
+    },
+    "safetyMonitor": {
+      "title": "Safety Monitor",
+      "description": "Review explainable vital-sign trends and medication administration exceptions.",
+      "cta": "Review Exceptions",
+      "badge": "Monitoring"
+    },
+    "stats": {
+      "title": "Platform Overview",
+      "documentsCreated": "Documents Created",
+      "carePlans": "Care Plans",
+      "shiftsScheduled": "Shifts Scheduled",
+      "timeSaved": "Time Saved",
+      "activeWorkflows": "Active workflows",
+      "automatedChecks": "Automated tests",
+      "sisDomains": "SIS domains",
+      "languages": "Languages"
+    }
+  },
+  "common": {
+    "loading": "Loading...",
+    "error": "Error",
+    "success": "Success",
+    "save": "Save",
+    "cancel": "Cancel",
+    "export": "Export",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "back": "Back",
+    "next": "Next",
+    "start": "Start",
+    "stop": "Stop",
+    "reset": "Reset",
+    "recording": "Recording",
+    "processing": "Processing...",
+    "minutes": "minutes",
+    "hours": "hours"
+  }
+}

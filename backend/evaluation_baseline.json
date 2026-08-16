@@ -1,0 +1,9 @@
+{
+  "policy_version": "clinical-risk-regression-v1",
+  "minimums": {
+    "risk_precision": 0.99,
+    "risk_recall": 0.95,
+    "risk_f1": 0.97,
+    "average_groundedness": 0.95
+  }
+}

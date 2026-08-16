@@ -1,0 +1,93 @@
+{
+  "app": {
+    "name": "CareFlow AI",
+    "tagline": "KI für die Pflege"
+  },
+  "nav": {
+    "dashboard": "Dashboard",
+    "modules": "Module",
+    "voiceDoc": "Sprachdokumentation",
+    "sisPlanner": "SIS-Assistent",
+    "shiftScheduler": "Dienstplanung",
+    "qualityCenter": "Qualitätszentrum",
+    "clinicalLab": "Clinical AI Lab",
+    "safetyMonitor": "Sicherheitsmonitor",
+    "integrationHub": "Integration Hub",
+    "reviewInbox": "Prüfpostfach",
+    "settings": "Einstellungen",
+    "language": "Sprache"
+  },
+  "dashboard": {
+    "welcome": "Willkommen bei CareFlow AI",
+    "subtitle": "Ihre KI-gestützte Plattform für effiziente Pflege — von Sprachdokumentation bis intelligenter Dienstplanung.",
+    "modulesTitle": "Module",
+    "modulesSubtitle": "Wählen Sie ein Modul, um zu beginnen",
+    "voiceDoc": {
+      "title": "Sprachdokumentation",
+      "description": "Sprechen Sie Ihre Dokumentation einfach ein. Unsere KI strukturiert Ihre Sprache in professionelle Pflegeberichte.",
+      "cta": "Dokumentation starten",
+      "badge": "Stimme"
+    },
+    "sisPlanner": {
+      "title": "SIS-Assistent",
+      "description": "Bewohnergespräche aufzeichnen und KI-gestützt in strukturierte Pflegepläne nach den 6 SIS-Themenfeldern umwandeln.",
+      "cta": "Pflegeplan erstellen",
+      "badge": "Planung"
+    },
+    "shiftScheduler": {
+      "title": "Dienstplanung",
+      "description": "KI-optimierte Schichtplanung unter Berücksichtigung von Verfügbarkeiten, Qualifikationen und Bewohnerbedarfen.",
+      "cta": "Dienstplan erstellen",
+      "badge": "Neu"
+    },
+    "qualityCenter": {
+      "title": "Qualitätszentrum",
+      "description": "Dokumentation vor der Freigabe prüfen und eine risikobasierte Schichtübergabe erstellen.",
+      "cta": "Qualität prüfen",
+      "badge": "Sicherheit"
+    },
+    "clinicalLab": {
+      "title": "Clinical AI Lab",
+      "description": "Quellentreue messen, synthetische Benchmarks ausführen und FHIR-Entwürfe validieren.",
+      "cta": "Evaluation öffnen",
+      "badge": "Evaluation"
+    },
+    "safetyMonitor": {
+      "title": "Sicherheitsmonitor",
+      "description": "Erklärbare Vitalwert-Trends und Ausnahmen bei der Medikamentengabe prüfen.",
+      "cta": "Ausnahmen prüfen",
+      "badge": "Monitoring"
+    },
+    "stats": {
+      "title": "Plattform-Übersicht",
+      "documentsCreated": "Dokumente erstellt",
+      "carePlans": "Pflegepläne",
+      "shiftsScheduled": "Schichten geplant",
+      "timeSaved": "Zeit gespart",
+      "activeWorkflows": "Aktive Workflows",
+      "automatedChecks": "Automatisierte Tests",
+      "sisDomains": "SIS-Themenfelder",
+      "languages": "Sprachen"
+    }
+  },
+  "common": {
+    "loading": "Laden...",
+    "error": "Fehler",
+    "success": "Erfolgreich",
+    "save": "Speichern",
+    "cancel": "Abbrechen",
+    "export": "Exportieren",
+    "delete": "Löschen",
+    "edit": "Bearbeiten",
+    "close": "Schließen",
+    "back": "Zurück",
+    "next": "Weiter",
+    "start": "Starten",
+    "stop": "Stoppen",
+    "reset": "Zurücksetzen",
+    "recording": "Aufnahme läuft",
+    "processing": "Verarbeitung...",
+    "minutes": "Minuten",
+    "hours": "Stunden"
+  }
+}

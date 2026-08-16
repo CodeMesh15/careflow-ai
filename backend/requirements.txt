@@ -1,0 +1,10 @@
+fastapi==0.141.1
+uvicorn[standard]==0.30.0
+python-dotenv==1.2.2
+openai==1.50.0
+pydantic==2.9.0
+python-multipart==0.0.32
+SQLAlchemy==2.0.51
+alembic==1.18.5
+cryptography==50.0.0
+PyJWT[crypto]==2.13.0

@@ -1,0 +1,14 @@
+.git
+.github
+.audit-venv
+**/.venv
+**/__pycache__
+**/*.pyc
+**/.env
+**/*.log
+backend/data/*.db*
+backend/mlruns
+frontend/node_modules
+frontend/dist
+frontend/test-results
+frontend/playwright-report
