@@ -6,8 +6,20 @@ from alembic import command
 from alembic.config import Config
 from sqlalchemy import create_engine, inspect, text
 
+from persistence.database import normalize_database_url
+
 
 class MigrationTests(unittest.TestCase):
+    def test_render_postgres_url_uses_psycopg_driver(self):
+        self.assertEqual(
+            normalize_database_url("postgresql://careflow:secret@db.internal/careflow"),
+            "postgresql+psycopg://careflow:secret@db.internal/careflow",
+        )
+        self.assertEqual(
+            normalize_database_url("postgres://careflow:secret@db.internal/careflow"),
+            "postgresql+psycopg://careflow:secret@db.internal/careflow",
+        )
+
     def test_empty_database_bootstraps_to_head(self):
         with tempfile.TemporaryDirectory() as directory:
             database = Path(directory) / "empty.db"
